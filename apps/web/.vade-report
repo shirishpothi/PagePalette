@@ -1,0 +1,8 @@
+# Vercel Speed Insights integration report
+
+The archived React Router app includes @vercel/speed-insights in
+archive/apps/web/package.json and renders SpeedInsights in
+archive/apps/web/src/app/root.tsx.
+
+The current static site is separate. This report does not enable tracking
+on the static site or verify that Vercel receives metrics.
